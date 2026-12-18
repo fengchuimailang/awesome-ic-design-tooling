@@ -1,0 +1,96 @@
+{
+  "directions": {
+    "rtl-parsing": [
+      "RTL Understanding and Parsing",
+      "RTL 理解与解析"
+    ],
+    "simulation-verification": [
+      "Simulation, Verification and Formal",
+      "仿真、验证与形式化"
+    ],
+    "synthesis": [
+      "Logic Synthesis",
+      "逻辑综合"
+    ],
+    "physical-design": [
+      "Physical Design and Timing",
+      "物理设计与时序"
+    ],
+    "physical-verification": [
+      "Physical Verification and Layout",
+      "物理验证与版图"
+    ],
+    "pdk-data": [
+      "PDKs and Design Data",
+      "PDK 与设计数据"
+    ],
+    "reference-designs": [
+      "Reference Designs",
+      "参考设计"
+    ],
+    "analog-rf": [
+      "Analog and RF",
+      "模拟与射频"
+    ],
+    "agent-integration": [
+      "Agent Integrations and Evaluation",
+      "Agent 集成与评测"
+    ]
+  },
+  "tags": {
+    "rtl": ["RTL", "RTL"],
+    "parsing": ["Parsing / elaboration", "解析 / elaboration"],
+    "lint": ["Lint / formatting", "Lint / 格式化"],
+    "simulation": ["Simulation", "仿真"],
+    "verification": ["Verification", "验证"],
+    "formal": ["Formal verification", "形式验证"],
+    "equivalence": ["Equivalence checking", "等价性检查"],
+    "testbench": ["Testbench", "测试平台"],
+    "waveform": ["Waveforms", "波形分析"],
+    "synthesis": ["Synthesis", "综合"],
+    "physical-design": ["Physical design", "物理设计"],
+    "sta": ["Static timing analysis", "静态时序分析"],
+    "drc": ["DRC", "DRC"],
+    "lvs": ["LVS", "LVS"],
+    "layout": ["Layout", "版图"],
+    "extraction": ["Parasitic extraction", "寄生提取"],
+    "pdk": ["PDK", "PDK"],
+    "design-data": ["Design data / formats", "设计数据 / 格式"],
+    "reference-design": ["Reference design", "参考设计"],
+    "risc-v": ["RISC-V", "RISC-V"],
+    "analog": ["Analog / RF", "模拟 / RF"],
+    "spice": ["SPICE simulation", "SPICE 仿真"],
+    "schematic": ["Schematic", "原理图"],
+    "layout-automation": ["Layout automation", "版图自动化"],
+    "sizing": ["Circuit sizing", "电路尺寸优化"],
+    "gm-id": ["gm/ID methodology", "gm/ID 方法学"],
+    "circuit-generator": ["Circuit generator", "电路生成器"],
+    "benchmark": ["Benchmark", "基准"],
+    "agent-integration": ["Agent integration", "Agent 集成"],
+    "commercial": ["Commercial tool", "商业工具"]
+  },
+  "types": {
+    "tool": ["Tool", "工具"],
+    "library": ["Library", "库"],
+    "framework": ["Flow framework", "流程框架"],
+    "pdk": ["PDK / process data", "PDK / 工艺数据"],
+    "design": ["Reference design", "参考设计"],
+    "research": ["Research project", "研究项目"],
+    "benchmark": ["Benchmark / dataset", "基准 / 数据集"]
+  },
+  "interfaces": {
+    "cli": ["CLI", "命令行"],
+    "tcl": ["Tcl", "Tcl"],
+    "python": ["Python", "Python"],
+    "cpp": ["C++", "C++"],
+    "rust": ["Rust", "Rust"],
+    "shared-library": ["Shared library", "共享库"],
+    "gui": ["GUI", "图形界面"],
+    "data": ["Data / files", "数据 / 文件"]
+  },
+  "access": {
+    "open": ["Open source", "开源"],
+    "academic": ["Academic / restricted", "学术 / 受限"],
+    "commercial": ["Commercial license", "商业授权"]
+  }
+}
