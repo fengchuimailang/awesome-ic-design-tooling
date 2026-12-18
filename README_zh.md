@@ -2,7 +2,7 @@
 
 # Awesome IC Design Tooling
 
-[English](README.md)
+[打开双语网站](https://fengchuimailang.github.io/awesome-ic-design-tooling/) · [English](README.md)
 
 面向 **IC 设计 Agent 构建者**的库、工具、PDK 与参考设计目录，覆盖数字与模拟全流程。资源本身无需使用 AI：关键是能否帮助 agent 理解设计、调用工具、检查结果或参考可运行实例。
 

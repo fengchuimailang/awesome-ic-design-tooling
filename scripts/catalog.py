@@ -344,7 +344,9 @@ def render_all(taxonomy, records, cache):
         other = "README_zh.md" if not lang else "README.md"
         language = "简体中文" if not lang else "English"
         home = ["# Awesome IC Design Tooling",
-                f"[{language}]({other})",
+                text_pair(
+                    f"[Browse the website](https://fengchuimailang.github.io/awesome-ic-design-tooling/) · [{language}]({other})",
+                    f"[打开双语网站](https://fengchuimailang.github.io/awesome-ic-design-tooling/) · [{language}]({other})", lang),
                 text_pair(
                     "A curated catalog of **libraries, tools, PDKs and reference designs for building IC design agents**, covering the full digital and analog flow. A resource does not need to use AI to belong here; what matters is whether an agent can understand designs, call tools, check results, or learn from runnable examples.",
                     "面向 **IC 设计 Agent 构建者**的库、工具、PDK 与参考设计目录，覆盖数字与模拟全流程。资源本身无需使用 AI：关键是能否帮助 agent 理解设计、调用工具、检查结果或参考可运行实例。", lang),

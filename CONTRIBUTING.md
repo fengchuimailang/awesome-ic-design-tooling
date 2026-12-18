@@ -36,6 +36,20 @@ GitHub stars, push times, and archived flags are snapshots in `data/repo-stats.j
 
 Personal run records (commands, environments, results, pitfalls) go in `notes/`, one topic per file named `tool-topic.md`. These are editorial content, not generated, and may later be distilled into agent skills.
 
+## Website
+
+The bilingual website in `site/` is generated from the same resource files:
+
+```sh
+cd site
+npm install
+npm run dev      # local dev server (exports data first)
+npm run build    # typecheck + build + prerender all pages
+npm test         # verify the prerendered build
+```
+
+For GitHub Pages builds set `SITE_BASE=/awesome-ic-design-tooling/` and `SITE_URL=https://fengchuimailang.github.io/awesome-ic-design-tooling/`. Deployment runs automatically via `.github/workflows/deploy-website.yml` when resources, data, scripts, or site files change on `main`.
+
 ## Style
 
 - Link primary sources; do not copy third-party documentation or code.

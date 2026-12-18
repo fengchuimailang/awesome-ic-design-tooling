@@ -4,6 +4,10 @@
 
 This repository is a curated resource catalog for building IC design agents, not an installable software package. `README.md` is the English landing page and `README_zh.md` its Simplified Chinese counterpart; both are generated from bilingual resource files in `resources/<direction>/<id>.md`. Direction indexes group resources by access class (open source / academic / commercial), then alphabetically. `resources/tags/` provides tag indexes. `data/taxonomy.json` defines the fixed vocabulary (directions, tags, types, interfaces, access); `data/repo-stats.json` holds GitHub snapshots. `scripts/catalog.py` renders the catalog using only the Python standard library. `notes/` holds personal experiment records (command sequences, pitfalls) that may later become agent skills. `templates/resource.md` is the resource template; see `CONTRIBUTING.md` for the metadata schema. `LICENSE` covers original repository content; linked resources retain their own terms.
 
+## Website
+
+`site/` is a Vite + React + Tailwind bilingual static site. `scripts/export_site.py` exports the same validated records to `site/src/generated/catalog.json` (gitignored); `npm run build` in `site/` typechecks, builds, and prerenders all pages (SSR). Use `SITE_BASE` (must start and end with `/`) and `SITE_URL` for GitHub Pages builds. `.github/workflows/deploy-website.yml` deploys `site/dist` to Pages; `validate-catalog.yml` checks the Markdown catalog. After resource edits, regenerate the Markdown catalog first, then rebuild the site.
+
 ## Development and Validation
 
 No dependency installation is required. After editing resource metadata or descriptions, regenerate and validate:

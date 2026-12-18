@@ -2,7 +2,7 @@
 
 # Awesome IC Design Tooling
 
-[简体中文](README_zh.md)
+[Browse the website](https://fengchuimailang.github.io/awesome-ic-design-tooling/) · [简体中文](README_zh.md)
 
 A curated catalog of **libraries, tools, PDKs and reference designs for building IC design agents**, covering the full digital and analog flow. A resource does not need to use AI to belong here; what matters is whether an agent can understand designs, call tools, check results, or learn from runnable examples.
 
