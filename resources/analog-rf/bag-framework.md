@@ -63,8 +63,8 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [ucb-art/BAG_framework](https://github.com/ucb-art/BAG_framework) | 176 | 2022-12-04T01:18:38Z | 2026-12-18T13:15:52Z | Snapshot / 快照 |
-| [ucb-art/bag3_skywater130_workspace](https://github.com/ucb-art/bag3_skywater130_workspace) | 7 | 2024-05-27T16:58:51Z | 2026-12-18T13:15:52Z | Snapshot / 快照 |
+| [ucb-art/BAG_framework](https://github.com/ucb-art/BAG_framework) | 176 | 2022-12-04T01:18:38Z | 2026-12-18T14:23:01Z | Snapshot / 快照 |
+| [ucb-art/bag3_skywater130_workspace](https://github.com/ucb-art/bag3_skywater130_workspace) | 7 | 2024-05-27T16:58:51Z | 2026-12-18T14:23:01Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

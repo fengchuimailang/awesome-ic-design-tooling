@@ -11,9 +11,11 @@
 数字流程：
 
 ```
-RTL 理解      slang / Surelog+UHDM / Verible / PyVerilog / sv-parser
+设计入口      Verilog / SystemVerilog / VHDL; 生成器: Chisel / SpinalHDL / Amaranth
     │
-仿真验证      Verilator / Icarus Verilog + cocotb ── 波形: GTKWave / wellen
+RTL 理解      slang / Surelog+UHDM / Verible / PyVerilog / sv-parser (IR: FIRRTL / CIRCT)
+    │
+仿真验证      Verilator / Icarus Verilog / GHDL + cocotb ── 波形: GTKWave / wellen
     │
 形式验证      SymbiYosys / eqy (基于 Yosys)
     │
@@ -50,12 +52,13 @@ GDSII ── 依赖: sky130 / GF180 / IHP SG13G2 / ASAP7 PDK
 | 方向 | 主要资源数 |
 | --- | ---: |
 | [RTL 理解与解析](resources/rtl-parsing/README_zh.md) | 5 |
-| [仿真、验证与形式化](resources/simulation-verification/README_zh.md) | 7 |
+| [HDL 语言与生成器](resources/hdl-languages/README_zh.md) | 8 |
+| [仿真、验证与形式化](resources/simulation-verification/README_zh.md) | 8 |
 | [逻辑综合](resources/synthesis/README_zh.md) | 1 |
 | [物理设计与时序](resources/physical-design/README_zh.md) | 4 |
 | [物理验证与版图](resources/physical-verification/README_zh.md) | 3 |
 | [PDK 与设计数据](resources/pdk-data/README_zh.md) | 5 |
-| [参考设计](resources/reference-designs/README_zh.md) | 3 |
+| [参考设计](resources/reference-designs/README_zh.md) | 5 |
 | [模拟与射频](resources/analog-rf/README_zh.md) | 12 |
 | [Agent 集成与评测](resources/agent-integration/README_zh.md) | 0 |
 

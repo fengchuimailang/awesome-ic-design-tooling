@@ -12,3 +12,5 @@
 | [sky130 5T OTA](../../resources/analog-rf/sky130-ota5t.md) | Analog and RF / 模拟与射频 | Data / files | Apache-2.0 |
 | [sky130 Bandgap Reference](../../resources/analog-rf/sky130-bandgap-reference.md) | Analog and RF / 模拟与射频 | Data / files | Apache-2.0 |
 | [sky130 Miller Two-Stage OpAmp](../../resources/analog-rf/sky130-miller-opamp.md) | Analog and RF / 模拟与射频 | Data / files | MIT |
+| [VexRiscv](../../resources/reference-designs/vexriscv.md) | Reference Designs / 参考设计 | Data / files | MIT |
+| [XiangShan (香山)](../../resources/reference-designs/xiangshan.md) | Reference Designs / 参考设计 | Data / files | MulanPSL-2.0 |

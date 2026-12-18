@@ -7,10 +7,13 @@
 | Resource / 资源 | Direction / 方向 | Interfaces / 接口 | License |
 | --- | --- | --- | --- |
 | [cocotb](../../resources/simulation-verification/cocotb.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | Python | BSD-3-Clause |
+| [GHDL](../../resources/simulation-verification/ghdl.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | CLI | GPL-2.0 |
 | [GTKWave](../../resources/simulation-verification/gtkwave.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | CLI / Tcl / GUI | GPL-2.0 |
 | [Icarus Verilog](../../resources/simulation-verification/iverilog.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | CLI | GPL-2.0 |
+| [MyHDL](../../resources/hdl-languages/myhdl.md) | HDL Languages and Generators / HDL 语言与生成器 | Python | LGPL-2.1 |
 | [ngspice](../../resources/analog-rf/ngspice.md) | Analog and RF / 模拟与射频 | CLI / Shared library / Tcl | BSD-style mix (see COPYING) |
 | [PySpice](../../resources/analog-rf/pyspice.md) | Analog and RF / 模拟与射频 | Python | GPL-3.0 |
+| [SystemC](../../resources/hdl-languages/systemc.md) | HDL Languages and Generators / HDL 语言与生成器 | C++ | Apache-2.0 |
 | [Verilator](../../resources/simulation-verification/verilator.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | CLI / C++ | LGPL-3.0 / Artistic-2.0 |
 | [wellen](../../resources/simulation-verification/wellen.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | Rust / Python | BSD-3-Clause |
 | [Xyce](../../resources/analog-rf/xyce.md) | Analog and RF / 模拟与射频 | CLI | GPL-3.0 |

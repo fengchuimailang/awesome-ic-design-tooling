@@ -28,9 +28,11 @@ LINK_KINDS = ("repository", "source", "docs", "paper")
 ACCESS_ORDER = ("open", "academic", "commercial")
 
 FLOW_DIGITAL = """\
-RTL understanding   slang / Surelog+UHDM / Verible / PyVerilog / sv-parser
+Design entry        Verilog / SystemVerilog / VHDL; generators: Chisel / SpinalHDL / Amaranth
     |
-Simulation          Verilator / Icarus Verilog + cocotb -- waveforms: GTKWave / wellen
+RTL understanding   slang / Surelog+UHDM / Verible / PyVerilog / sv-parser (IR: FIRRTL / CIRCT)
+    |
+Simulation          Verilator / Icarus Verilog / GHDL + cocotb -- waveforms: GTKWave / wellen
     |
 Formal              SymbiYosys / eqy (on Yosys)
     |
@@ -46,9 +48,11 @@ GDSII -- needs: sky130 / GF180 / IHP SG13G2 / ASAP7 PDKs
 Reference designs   picorv32 -> Ibex -> OpenTitan (small to large)"""
 
 FLOW_DIGITAL_ZH = """\
-RTL 理解      slang / Surelog+UHDM / Verible / PyVerilog / sv-parser
+设计入口      Verilog / SystemVerilog / VHDL; 生成器: Chisel / SpinalHDL / Amaranth
     │
-仿真验证      Verilator / Icarus Verilog + cocotb ── 波形: GTKWave / wellen
+RTL 理解      slang / Surelog+UHDM / Verible / PyVerilog / sv-parser (IR: FIRRTL / CIRCT)
+    │
+仿真验证      Verilator / Icarus Verilog / GHDL + cocotb ── 波形: GTKWave / wellen
     │
 形式验证      SymbiYosys / eqy (基于 Yosys)
     │

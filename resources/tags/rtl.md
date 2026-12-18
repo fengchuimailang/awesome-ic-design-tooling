@@ -6,14 +6,24 @@
 
 | Resource / 资源 | Direction / 方向 | Interfaces / 接口 | License |
 | --- | --- | --- | --- |
+| [Amaranth](../../resources/hdl-languages/amaranth.md) | HDL Languages and Generators / HDL 语言与生成器 | Python | BSD-2-Clause |
+| [Bluespec (bsc)](../../resources/hdl-languages/bluespec.md) | HDL Languages and Generators / HDL 语言与生成器 | CLI | BSD-3-Clause |
+| [Chisel](../../resources/hdl-languages/chisel.md) | HDL Languages and Generators / HDL 语言与生成器 | Scala / CLI | Apache-2.0 |
+| [CIRCT](../../resources/hdl-languages/circt.md) | HDL Languages and Generators / HDL 语言与生成器 | CLI / C++ / Python | Apache-2.0 with LLVM exception |
+| [Clash](../../resources/hdl-languages/clash.md) | HDL Languages and Generators / HDL 语言与生成器 | Haskell / CLI | BSD-3-Clause |
 | [Ibex](../../resources/reference-designs/ibex.md) | Reference Designs / 参考设计 | Data / files | Apache-2.0 |
 | [Icarus Verilog](../../resources/simulation-verification/iverilog.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | CLI | GPL-2.0 |
+| [MyHDL](../../resources/hdl-languages/myhdl.md) | HDL Languages and Generators / HDL 语言与生成器 | Python | LGPL-2.1 |
 | [OpenTitan](../../resources/reference-designs/opentitan.md) | Reference Designs / 参考设计 | Data / files / Python | Apache-2.0 |
 | [PicoRV32](../../resources/reference-designs/picorv32.md) | Reference Designs / 参考设计 | Data / files | ISC |
 | [PyVerilog](../../resources/rtl-parsing/pyverilog.md) | RTL Understanding and Parsing / RTL 理解与解析 | Python | Apache-2.0 |
 | [slang](../../resources/rtl-parsing/slang.md) | RTL Understanding and Parsing / RTL 理解与解析 | CLI / C++ / Python | MIT |
+| [SpinalHDL](../../resources/hdl-languages/spinalhdl.md) | HDL Languages and Generators / HDL 语言与生成器 | Scala | LGPL (core) / MIT (lib) |
 | [Surelog + UHDM](../../resources/rtl-parsing/surelog.md) | RTL Understanding and Parsing / RTL 理解与解析 | CLI / C++ / Python | Apache-2.0 |
 | [sv-parser](../../resources/rtl-parsing/sv-parser.md) | RTL Understanding and Parsing / RTL 理解与解析 | Rust / Python | MIT / Apache-2.0 |
+| [SystemC](../../resources/hdl-languages/systemc.md) | HDL Languages and Generators / HDL 语言与生成器 | C++ | Apache-2.0 |
 | [Verible](../../resources/rtl-parsing/verible.md) | RTL Understanding and Parsing / RTL 理解与解析 | CLI | Apache-2.0 |
 | [Verilator](../../resources/simulation-verification/verilator.md) | Simulation, Verification and Formal / 仿真、验证与形式化 | CLI / C++ | LGPL-3.0 / Artistic-2.0 |
+| [VexRiscv](../../resources/reference-designs/vexriscv.md) | Reference Designs / 参考设计 | Data / files | MIT |
+| [XiangShan (香山)](../../resources/reference-designs/xiangshan.md) | Reference Designs / 参考设计 | Data / files | MulanPSL-2.0 |
 | [Yosys](../../resources/synthesis/yosys.md) | Logic Synthesis / 逻辑综合 | CLI / Tcl / Python / C++ | ISC |

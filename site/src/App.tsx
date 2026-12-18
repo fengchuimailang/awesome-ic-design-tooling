@@ -1,11 +1,11 @@
 import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
-import { ArrowRightIcon, LanguagesIcon, StarIcon, SearchIcon, FileCodeIcon, ActivityIcon, WrenchIcon, CircuitBoardIcon, LayersIcon, CpuIcon, BookOpenIcon, RadioIcon, NetworkIcon } from 'lucide-react';
+import { ArrowRightIcon, LanguagesIcon, StarIcon, SearchIcon, FileCodeIcon, ActivityIcon, WrenchIcon, CircuitBoardIcon, LayersIcon, CpuIcon, BookOpenIcon, RadioIcon, NetworkIcon, BracesIcon } from 'lucide-react';
 import { catalog, index, label, local, primaryRepo, repoLink, route, text, type Locale, type Page, type Resource } from './model';
 
 const MarkdownContent = lazy(() => import('./MarkdownContent'));
 
 const directionIcons: Record<string, typeof CpuIcon> = {
-  'rtl-parsing': FileCodeIcon, 'simulation-verification': ActivityIcon, synthesis: WrenchIcon,
+  'rtl-parsing': FileCodeIcon, 'hdl-languages': BracesIcon, 'simulation-verification': ActivityIcon, synthesis: WrenchIcon,
   'physical-design': CircuitBoardIcon, 'physical-verification': LayersIcon, 'pdk-data': CpuIcon,
   'reference-designs': BookOpenIcon, 'analog-rf': RadioIcon, 'agent-integration': NetworkIcon,
 };

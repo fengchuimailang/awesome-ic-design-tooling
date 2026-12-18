@@ -6,10 +6,13 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 11 |
+| [RTL](rtl.md) | 21 |
+| [VHDL](vhdl.md) | 1 |
+| [HDL generator](hdl-generator.md) | 6 |
+| [Hardware compiler](hardware-compiler.md) | 1 |
 | [Parsing / elaboration](parsing.md) | 5 |
 | [Lint / formatting](lint.md) | 3 |
-| [Simulation](simulation.md) | 8 |
+| [Simulation](simulation.md) | 11 |
 | [Verification](verification.md) | 6 |
 | [Formal verification](formal.md) | 3 |
 | [Equivalence checking](equivalence.md) | 1 |
@@ -24,8 +27,8 @@
 | [Parasitic extraction](extraction.md) | 1 |
 | [PDK](pdk.md) | 6 |
 | [Design data / formats](design-data.md) | 5 |
-| [Reference design](reference-design.md) | 6 |
-| [RISC-V](risc-v.md) | 3 |
+| [Reference design](reference-design.md) | 8 |
+| [RISC-V](risc-v.md) | 5 |
 | [Analog / RF](analog.md) | 13 |
 | [SPICE simulation](spice.md) | 3 |
 | [Schematic](schematic.md) | 2 |

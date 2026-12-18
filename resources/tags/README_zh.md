@@ -6,10 +6,13 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 11 |
+| [RTL](rtl.md) | 21 |
+| [VHDL](vhdl.md) | 1 |
+| [HDL 生成器](hdl-generator.md) | 6 |
+| [硬件编译器](hardware-compiler.md) | 1 |
 | [解析 / elaboration](parsing.md) | 5 |
 | [Lint / 格式化](lint.md) | 3 |
-| [仿真](simulation.md) | 8 |
+| [仿真](simulation.md) | 11 |
 | [验证](verification.md) | 6 |
 | [形式验证](formal.md) | 3 |
 | [等价性检查](equivalence.md) | 1 |
@@ -24,8 +27,8 @@
 | [寄生提取](extraction.md) | 1 |
 | [PDK](pdk.md) | 6 |
 | [设计数据 / 格式](design-data.md) | 5 |
-| [参考设计](reference-design.md) | 6 |
-| [RISC-V](risc-v.md) | 3 |
+| [参考设计](reference-design.md) | 8 |
+| [RISC-V](risc-v.md) | 5 |
 | [模拟 / RF](analog.md) | 13 |
 | [SPICE 仿真](spice.md) | 3 |
 | [原理图](schematic.md) | 2 |

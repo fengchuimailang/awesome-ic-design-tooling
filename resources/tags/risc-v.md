@@ -9,3 +9,5 @@
 | [Ibex](../../resources/reference-designs/ibex.md) | Reference Designs / 参考设计 | Data / files | Apache-2.0 |
 | [OpenTitan](../../resources/reference-designs/opentitan.md) | Reference Designs / 参考设计 | Data / files / Python | Apache-2.0 |
 | [PicoRV32](../../resources/reference-designs/picorv32.md) | Reference Designs / 参考设计 | Data / files | ISC |
+| [VexRiscv](../../resources/reference-designs/vexriscv.md) | Reference Designs / 参考设计 | Data / files | MIT |
+| [XiangShan (香山)](../../resources/reference-designs/xiangshan.md) | Reference Designs / 参考设计 | Data / files | MulanPSL-2.0 |

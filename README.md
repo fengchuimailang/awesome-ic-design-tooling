@@ -11,9 +11,11 @@ A curated catalog of **libraries, tools, PDKs and reference designs for building
 Digital flow:
 
 ```
-RTL understanding   slang / Surelog+UHDM / Verible / PyVerilog / sv-parser
+Design entry        Verilog / SystemVerilog / VHDL; generators: Chisel / SpinalHDL / Amaranth
     |
-Simulation          Verilator / Icarus Verilog + cocotb -- waveforms: GTKWave / wellen
+RTL understanding   slang / Surelog+UHDM / Verible / PyVerilog / sv-parser (IR: FIRRTL / CIRCT)
+    |
+Simulation          Verilator / Icarus Verilog / GHDL + cocotb -- waveforms: GTKWave / wellen
     |
 Formal              SymbiYosys / eqy (on Yosys)
     |
@@ -50,12 +52,13 @@ Each record has one primary direction, grouped by access class (open source / ac
 | Direction | Primary resources |
 | --- | ---: |
 | [RTL Understanding and Parsing](resources/rtl-parsing/README.md) | 5 |
-| [Simulation, Verification and Formal](resources/simulation-verification/README.md) | 7 |
+| [HDL Languages and Generators](resources/hdl-languages/README.md) | 8 |
+| [Simulation, Verification and Formal](resources/simulation-verification/README.md) | 8 |
 | [Logic Synthesis](resources/synthesis/README.md) | 1 |
 | [Physical Design and Timing](resources/physical-design/README.md) | 4 |
 | [Physical Verification and Layout](resources/physical-verification/README.md) | 3 |
 | [PDKs and Design Data](resources/pdk-data/README.md) | 5 |
-| [Reference Designs](resources/reference-designs/README.md) | 3 |
+| [Reference Designs](resources/reference-designs/README.md) | 5 |
 | [Analog and RF](resources/analog-rf/README.md) | 12 |
 | [Agent Integrations and Evaluation](resources/agent-integration/README.md) | 0 |
 

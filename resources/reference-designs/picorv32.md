@@ -55,7 +55,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [YosysHQ/picorv32](https://github.com/YosysHQ/picorv32) | 4,398 | 2026-09-07T08:01:26Z | 2026-12-18T13:15:52Z | Snapshot / 快照; archived / 已归档 |
+| [YosysHQ/picorv32](https://github.com/YosysHQ/picorv32) | 4,398 | 2026-09-07T08:01:26Z | 2026-12-18T14:23:01Z | Snapshot / 快照; archived / 已归档 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

@@ -4,6 +4,10 @@
       "RTL Understanding and Parsing",
       "RTL 理解与解析"
     ],
+    "hdl-languages": [
+      "HDL Languages and Generators",
+      "HDL 语言与生成器"
+    ],
     "simulation-verification": [
       "Simulation, Verification and Formal",
       "仿真、验证与形式化"
@@ -39,6 +43,9 @@
   },
   "tags": {
     "rtl": ["RTL", "RTL"],
+    "vhdl": ["VHDL", "VHDL"],
+    "hdl-generator": ["HDL generator", "HDL 生成器"],
+    "hardware-compiler": ["Hardware compiler", "硬件编译器"],
     "parsing": ["Parsing / elaboration", "解析 / elaboration"],
     "lint": ["Lint / formatting", "Lint / 格式化"],
     "simulation": ["Simulation", "仿真"],
@@ -72,6 +79,7 @@
   "types": {
     "tool": ["Tool", "工具"],
     "library": ["Library", "库"],
+    "language": ["HDL language", "HDL 语言"],
     "framework": ["Flow framework", "流程框架"],
     "pdk": ["PDK / process data", "PDK / 工艺数据"],
     "design": ["Reference design", "参考设计"],
@@ -82,6 +90,8 @@
     "cli": ["CLI", "命令行"],
     "tcl": ["Tcl", "Tcl"],
     "python": ["Python", "Python"],
+    "scala": ["Scala", "Scala"],
+    "haskell": ["Haskell", "Haskell"],
     "cpp": ["C++", "C++"],
     "rust": ["Rust", "Rust"],
     "shared-library": ["Shared library", "共享库"],
