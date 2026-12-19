@@ -54,7 +54,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [mole99/sky130_leo_ip__ota5t](https://github.com/mole99/sky130_leo_ip__ota5t) | 12 | 2025-06-27T18:01:16Z | 2026-12-19T00:23:13Z | Snapshot / 快照 |
+| [mole99/sky130_leo_ip__ota5t](https://github.com/mole99/sky130_leo_ip__ota5t) | 12 | 2025-06-27T18:01:16Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

@@ -71,8 +71,8 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [chipsalliance/chisel](https://github.com/chipsalliance/chisel) | 4,855 | 2026-12-18T19:35:49Z | 2026-12-19T00:23:13Z | Snapshot / 快照 |
-| [chipsalliance/firrtl](https://github.com/chipsalliance/firrtl) | 748 | 2024-08-20T18:13:34Z | 2026-12-19T00:23:13Z | Snapshot / 快照; archived / 已归档 |
+| [chipsalliance/chisel](https://github.com/chipsalliance/chisel) | 4,855 | 2026-12-18T19:35:49Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
+| [chipsalliance/firrtl](https://github.com/chipsalliance/firrtl) | 748 | 2024-08-20T18:13:34Z | 2026-12-19T00:33:44Z | Snapshot / 快照; archived / 已归档 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

@@ -56,7 +56,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [fossi-foundation/open-pdks](https://github.com/fossi-foundation/open-pdks) | 475 | 2026-12-17T14:15:59Z | 2026-12-19T00:23:13Z | Snapshot / 快照 |
+| [fossi-foundation/open-pdks](https://github.com/fossi-foundation/open-pdks) | 475 | 2026-12-17T14:15:59Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

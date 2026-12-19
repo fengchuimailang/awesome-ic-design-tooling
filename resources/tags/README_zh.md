@@ -6,7 +6,7 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 22 |
+| [RTL](rtl.md) | 23 |
 | [VHDL](vhdl.md) | 1 |
 | [HDL 生成器](hdl-generator.md) | 6 |
 | [硬件编译器](hardware-compiler.md) | 1 |
@@ -28,7 +28,7 @@
 | [PDK](pdk.md) | 6 |
 | [设计数据 / 格式](design-data.md) | 5 |
 | [参考设计](reference-design.md) | 9 |
-| [RISC-V](risc-v.md) | 5 |
+| [RISC-V](risc-v.md) | 6 |
 | [模拟 / RF](analog.md) | 13 |
 | [SPICE 仿真](spice.md) | 3 |
 | [原理图](schematic.md) | 2 |
@@ -36,4 +36,4 @@
 | [电路尺寸优化](sizing.md) | 2 |
 | [gm/ID 方法学](gm-id.md) | 2 |
 | [电路生成器](circuit-generator.md) | 1 |
-| [Agent 集成](agent-integration.md) | 1 |
+| [Agent 集成](agent-integration.md) | 2 |

@@ -6,7 +6,7 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 22 |
+| [RTL](rtl.md) | 23 |
 | [VHDL](vhdl.md) | 1 |
 | [HDL generator](hdl-generator.md) | 6 |
 | [Hardware compiler](hardware-compiler.md) | 1 |
@@ -28,7 +28,7 @@
 | [PDK](pdk.md) | 6 |
 | [Design data / formats](design-data.md) | 5 |
 | [Reference design](reference-design.md) | 9 |
-| [RISC-V](risc-v.md) | 5 |
+| [RISC-V](risc-v.md) | 6 |
 | [Analog / RF](analog.md) | 13 |
 | [SPICE simulation](spice.md) | 3 |
 | [Schematic](schematic.md) | 2 |
@@ -36,4 +36,4 @@
 | [Circuit sizing](sizing.md) | 2 |
 | [gm/ID methodology](gm-id.md) | 2 |
 | [Circuit generator](circuit-generator.md) | 1 |
-| [Agent integration](agent-integration.md) | 1 |
+| [Agent integration](agent-integration.md) | 2 |

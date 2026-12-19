@@ -6,4 +6,5 @@
 
 | Resource / 资源 | Direction / 方向 | Interfaces / 接口 | License |
 | --- | --- | --- | --- |
+| [auto-arch-tournament](../../resources/agent-integration/auto-arch-tournament.md) | Agent Integrations and Evaluation / Agent 集成与评测 | CLI / Data / files | Apache-2.0 |
 | [openTPU](../../resources/reference-designs/opentpu.md) | Reference Designs / 参考设计 | Data / files / Python / CLI | Apache-2.0 |

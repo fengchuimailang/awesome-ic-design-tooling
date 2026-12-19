@@ -64,7 +64,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [lowRISC/ibex](https://github.com/lowRISC/ibex) | 2,233 | 2026-12-18T18:06:40Z | 2026-12-19T00:23:13Z | Snapshot / 快照 |
+| [lowRISC/ibex](https://github.com/lowRISC/ibex) | 2,233 | 2026-12-18T18:06:40Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

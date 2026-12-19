@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Direction / 方向 | Interfaces / 接口 | License |
 | --- | --- | --- | --- |
+| [auto-arch-tournament](../../resources/agent-integration/auto-arch-tournament.md) | Agent Integrations and Evaluation / Agent 集成与评测 | CLI / Data / files | Apache-2.0 |
 | [Ibex](../../resources/reference-designs/ibex.md) | Reference Designs / 参考设计 | Data / files | Apache-2.0 |
 | [OpenTitan](../../resources/reference-designs/opentitan.md) | Reference Designs / 参考设计 | Data / files / Python | Apache-2.0 |
 | [PicoRV32](../../resources/reference-designs/picorv32.md) | Reference Designs / 参考设计 | Data / files | ISC |

@@ -62,7 +62,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [gtkwave/gtkwave](https://github.com/gtkwave/gtkwave) | 1,062 | 2026-11-12T16:08:48Z | 2026-12-19T00:23:13Z | Snapshot / 快照 |
+| [gtkwave/gtkwave](https://github.com/gtkwave/gtkwave) | 1,062 | 2026-11-12T16:08:48Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

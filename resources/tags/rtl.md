@@ -7,6 +7,7 @@
 | Resource / 资源 | Direction / 方向 | Interfaces / 接口 | License |
 | --- | --- | --- | --- |
 | [Amaranth](../../resources/hdl-languages/amaranth.md) | HDL Languages and Generators / HDL 语言与生成器 | Python | BSD-2-Clause |
+| [auto-arch-tournament](../../resources/agent-integration/auto-arch-tournament.md) | Agent Integrations and Evaluation / Agent 集成与评测 | CLI / Data / files | Apache-2.0 |
 | [Bluespec (bsc)](../../resources/hdl-languages/bluespec.md) | HDL Languages and Generators / HDL 语言与生成器 | CLI | BSD-3-Clause |
 | [Chisel](../../resources/hdl-languages/chisel.md) | HDL Languages and Generators / HDL 语言与生成器 | Scala / CLI | Apache-2.0 |
 | [CIRCT](../../resources/hdl-languages/circt.md) | HDL Languages and Generators / HDL 语言与生成器 | CLI / C++ / Python | Apache-2.0 with LLVM exception |
