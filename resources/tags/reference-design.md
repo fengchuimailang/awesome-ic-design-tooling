@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | [Ibex](../../resources/reference-designs/ibex.md) | Reference Designs / 参考设计 | Data / files | Apache-2.0 |
 | [OpenTitan](../../resources/reference-designs/opentitan.md) | Reference Designs / 参考设计 | Data / files / Python | Apache-2.0 |
+| [openTPU](../../resources/reference-designs/opentpu.md) | Reference Designs / 参考设计 | Data / files / Python / CLI | Apache-2.0 |
 | [PicoRV32](../../resources/reference-designs/picorv32.md) | Reference Designs / 参考设计 | Data / files | ISC |
 | [sky130 5T OTA](../../resources/analog-rf/sky130-ota5t.md) | Analog and RF / 模拟与射频 | Data / files | Apache-2.0 |
 | [sky130 Bandgap Reference](../../resources/analog-rf/sky130-bandgap-reference.md) | Analog and RF / 模拟与射频 | Data / files | Apache-2.0 |

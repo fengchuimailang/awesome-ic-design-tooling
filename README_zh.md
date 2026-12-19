@@ -58,7 +58,7 @@ GDSII ── 依赖: sky130 / GF180 / IHP SG13G2 / ASAP7 PDK
 | [物理设计与时序](resources/physical-design/README_zh.md) | 4 |
 | [物理验证与版图](resources/physical-verification/README_zh.md) | 3 |
 | [PDK 与设计数据](resources/pdk-data/README_zh.md) | 5 |
-| [参考设计](resources/reference-designs/README_zh.md) | 5 |
+| [参考设计](resources/reference-designs/README_zh.md) | 6 |
 | [模拟与射频](resources/analog-rf/README_zh.md) | 12 |
 | [Agent 集成与评测](resources/agent-integration/README_zh.md) | 0 |
 

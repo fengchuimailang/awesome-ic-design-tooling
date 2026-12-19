@@ -55,7 +55,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [PySpice-org/PySpice](https://github.com/PySpice-org/PySpice) | 898 | 2026-09-03T21:17:17Z | 2026-12-18T14:23:01Z | Snapshot / 快照 |
+| [PySpice-org/PySpice](https://github.com/PySpice-org/PySpice) | 898 | 2026-09-03T21:17:17Z | 2026-12-19T00:23:13Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

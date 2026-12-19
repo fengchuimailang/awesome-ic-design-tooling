@@ -6,4 +6,8 @@
 
 按访问条件分组，组内按名称排序。跨方向索引共用原始详情；仓库动态不影响排序。
 
-暂未收录资源，欢迎按贡献指南推荐。
+## 开源
+
+| 资源 / 简介 | 接口 | License | 标签 / 类型 | 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | --- | --- | ---: | --- |
+| **[openTPU](../../resources/reference-designs/opentpu.md)**<br>AI agent 开发的加速器单仓库：SystemVerilog RTL、ISA、位精确仿真器、内核编译器与主机软件栈，在 Kintex-7 FPGA 卡上运行 LLM。 | 数据 / 文件 / Python / 命令行 | Apache-2.0 | [参考设计](../../resources/tags/reference-design.md) · [RTL](../../resources/tags/rtl.md) · [Agent 集成](../../resources/tags/agent-integration.md)<br>参考设计 · 跨方向索引 | — | [FeSens/openTPU](https://github.com/FeSens/openTPU) | 1,094 | 2026-11-11<br>采集 2026-12-19 |

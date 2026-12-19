@@ -58,7 +58,7 @@ Each record has one primary direction, grouped by access class (open source / ac
 | [Physical Design and Timing](resources/physical-design/README.md) | 4 |
 | [Physical Verification and Layout](resources/physical-verification/README.md) | 3 |
 | [PDKs and Design Data](resources/pdk-data/README.md) | 5 |
-| [Reference Designs](resources/reference-designs/README.md) | 5 |
+| [Reference Designs](resources/reference-designs/README.md) | 6 |
 | [Analog and RF](resources/analog-rf/README.md) | 12 |
 | [Agent Integrations and Evaluation](resources/agent-integration/README.md) | 0 |
 

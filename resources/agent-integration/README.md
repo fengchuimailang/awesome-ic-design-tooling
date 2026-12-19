@@ -6,4 +6,8 @@
 
 Grouped by access class, then alphabetical. Cross-references share the original record; repository activity does not affect ordering.
 
-No resources recorded yet. Suggestions welcome via the contribution guide.
+## Open source
+
+| Resource / Summary | Interfaces | License | Tags / Type | Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | --- | --- | ---: | --- |
+| **[openTPU](../../resources/reference-designs/opentpu.md)**<br>AI-agent-developed accelerator monorepo: SystemVerilog RTL, ISA, bit-exact simulator, kernel compiler and host stack, running LLMs on a Kintex-7 FPGA card. | Data / files / Python / CLI | Apache-2.0 | [Reference design](../../resources/tags/reference-design.md) · [RTL](../../resources/tags/rtl.md) · [Agent integration](../../resources/tags/agent-integration.md)<br>Reference design · cross-reference | — | [FeSens/openTPU](https://github.com/FeSens/openTPU) | 1,094 | 2026-11-11<br>Fetched 2026-12-19 |

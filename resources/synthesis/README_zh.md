@@ -10,4 +10,4 @@
 
 | 资源 / 简介 | 接口 | License | 标签 / 类型 | 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | --- | --- | ---: | --- |
-| **[Yosys](../../resources/synthesis/yosys.md)**<br>开源综合套件：RTL 到门级网表（内含 ABC）；也是形式验证流程的引擎。 | 命令行 / Tcl / Python / C++ | ISC | [综合](../../resources/tags/synthesis.md) · [RTL](../../resources/tags/rtl.md) · [形式验证](../../resources/tags/formal.md)<br>工具 / 流程框架 | [文档](https://yosyshq.readthedocs.io/projects/yosys/en/latest/) | [YosysHQ/yosys](https://github.com/YosysHQ/yosys) | 4,990 | 2026-12-18<br>采集 2026-12-18 |
+| **[Yosys](../../resources/synthesis/yosys.md)**<br>开源综合套件：RTL 到门级网表（内含 ABC）；也是形式验证流程的引擎。 | 命令行 / Tcl / Python / C++ | ISC | [综合](../../resources/tags/synthesis.md) · [RTL](../../resources/tags/rtl.md) · [形式验证](../../resources/tags/formal.md)<br>工具 / 流程框架 | [文档](https://yosyshq.readthedocs.io/projects/yosys/en/latest/) | [YosysHQ/yosys](https://github.com/YosysHQ/yosys) | 4,992 | 2026-12-18<br>采集 2026-12-19 |
