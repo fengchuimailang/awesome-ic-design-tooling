@@ -64,7 +64,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [llvm/circt](https://github.com/llvm/circt) | 2,296 | 2026-12-18T17:47:28Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
+| [llvm/circt](https://github.com/llvm/circt) | 2,300 | 2026-12-24T01:21:46Z | 2026-12-29T04:32:00Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

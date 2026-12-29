@@ -62,7 +62,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [OpenXiangShan/XiangShan](https://github.com/OpenXiangShan/XiangShan) | 7,484 | 2026-12-18T22:02:42Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
+| [OpenXiangShan/XiangShan](https://github.com/OpenXiangShan/XiangShan) | 7,500 | 2026-12-29T04:14:35Z | 2026-12-29T04:32:00Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

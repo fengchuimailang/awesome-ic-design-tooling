@@ -67,7 +67,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [YosysHQ/yosys](https://github.com/YosysHQ/yosys) | 4,992 | 2026-12-18T18:07:10Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
+| [YosysHQ/yosys](https://github.com/YosysHQ/yosys) | 5,026 | 2026-12-28T17:06:37Z | 2026-12-29T04:32:00Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 

@@ -6,7 +6,7 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 23 |
+| [RTL](rtl.md) | 24 |
 | [VHDL](vhdl.md) | 1 |
 | [HDL generator](hdl-generator.md) | 6 |
 | [Hardware compiler](hardware-compiler.md) | 1 |
@@ -18,6 +18,7 @@
 | [Equivalence checking](equivalence.md) | 1 |
 | [Testbench](testbench.md) | 1 |
 | [Waveforms](waveform.md) | 2 |
+| [Visualization](visualization.md) | 1 |
 | [Synthesis](synthesis.md) | 3 |
 | [Physical design](physical-design.md) | 4 |
 | [Static timing analysis](sta.md) | 4 |

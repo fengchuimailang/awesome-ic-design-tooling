@@ -51,7 +51,7 @@ Each record has one primary direction, grouped by access class (open source / ac
 
 | Direction | Primary resources |
 | --- | ---: |
-| [RTL Understanding and Parsing](resources/rtl-parsing/README.md) | 5 |
+| [RTL Understanding and Parsing](resources/rtl-parsing/README.md) | 6 |
 | [HDL Languages and Generators](resources/hdl-languages/README.md) | 8 |
 | [Simulation, Verification and Formal](resources/simulation-verification/README.md) | 8 |
 | [Logic Synthesis](resources/synthesis/README.md) | 1 |

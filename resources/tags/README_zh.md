@@ -6,7 +6,7 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 23 |
+| [RTL](rtl.md) | 24 |
 | [VHDL](vhdl.md) | 1 |
 | [HDL 生成器](hdl-generator.md) | 6 |
 | [硬件编译器](hardware-compiler.md) | 1 |
@@ -18,6 +18,7 @@
 | [等价性检查](equivalence.md) | 1 |
 | [测试平台](testbench.md) | 1 |
 | [波形分析](waveform.md) | 2 |
+| [可视化](visualization.md) | 1 |
 | [综合](synthesis.md) | 3 |
 | [物理设计](physical-design.md) | 4 |
 | [静态时序分析](sta.md) | 4 |

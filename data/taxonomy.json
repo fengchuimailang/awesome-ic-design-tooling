@@ -54,6 +54,7 @@
     "equivalence": ["Equivalence checking", "等价性检查"],
     "testbench": ["Testbench", "测试平台"],
     "waveform": ["Waveforms", "波形分析"],
+    "visualization": ["Visualization", "可视化"],
     "synthesis": ["Synthesis", "综合"],
     "physical-design": ["Physical design", "物理设计"],
     "sta": ["Static timing analysis", "静态时序分析"],

@@ -51,7 +51,7 @@ GDSII ── 依赖: sky130 / GF180 / IHP SG13G2 / ASAP7 PDK
 
 | 方向 | 主要资源数 |
 | --- | ---: |
-| [RTL 理解与解析](resources/rtl-parsing/README_zh.md) | 5 |
+| [RTL 理解与解析](resources/rtl-parsing/README_zh.md) | 6 |
 | [HDL 语言与生成器](resources/hdl-languages/README_zh.md) | 8 |
 | [仿真、验证与形式化](resources/simulation-verification/README_zh.md) | 8 |
 | [逻辑综合](resources/synthesis/README_zh.md) | 1 |

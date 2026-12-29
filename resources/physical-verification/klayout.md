@@ -63,7 +63,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [KLayout/klayout](https://github.com/KLayout/klayout) | 1,293 | 2026-12-13T17:39:42Z | 2026-12-19T00:33:44Z | Snapshot / 快照 |
+| [KLayout/klayout](https://github.com/KLayout/klayout) | 1,303 | 2026-12-27T16:17:55Z | 2026-12-29T04:32:00Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or tool quality.
 
