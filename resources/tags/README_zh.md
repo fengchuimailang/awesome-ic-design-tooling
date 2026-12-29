@@ -6,7 +6,7 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 24 |
+| [RTL](rtl.md) | 25 |
 | [VHDL](vhdl.md) | 1 |
 | [HDL 生成器](hdl-generator.md) | 6 |
 | [硬件编译器](hardware-compiler.md) | 1 |
@@ -28,8 +28,8 @@
 | [寄生提取](extraction.md) | 1 |
 | [PDK](pdk.md) | 6 |
 | [设计数据 / 格式](design-data.md) | 5 |
-| [参考设计](reference-design.md) | 9 |
-| [RISC-V](risc-v.md) | 6 |
+| [参考设计](reference-design.md) | 10 |
+| [RISC-V](risc-v.md) | 7 |
 | [模拟 / RF](analog.md) | 13 |
 | [SPICE 仿真](spice.md) | 3 |
 | [原理图](schematic.md) | 2 |

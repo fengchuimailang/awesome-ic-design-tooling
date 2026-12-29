@@ -19,6 +19,7 @@
 | [OpenTitan](../../resources/reference-designs/opentitan.md) | Reference Designs / 参考设计 | Data / files / Python | Apache-2.0 |
 | [openTPU](../../resources/reference-designs/opentpu.md) | Reference Designs / 参考设计 | Data / files / Python / CLI | Apache-2.0 |
 | [PicoRV32](../../resources/reference-designs/picorv32.md) | Reference Designs / 参考设计 | Data / files | ISC |
+| [PicoSoC](../../resources/reference-designs/picosoc.md) | Reference Designs / 参考设计 | Data / files | ISC |
 | [PyVerilog](../../resources/rtl-parsing/pyverilog.md) | RTL Understanding and Parsing / RTL 理解与解析 | Python | Apache-2.0 |
 | [slang](../../resources/rtl-parsing/slang.md) | RTL Understanding and Parsing / RTL 理解与解析 | CLI / C++ / Python | MIT |
 | [SpinalHDL](../../resources/hdl-languages/spinalhdl.md) | HDL Languages and Generators / HDL 语言与生成器 | Scala | LGPL (core) / MIT (lib) |

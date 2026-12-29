@@ -6,7 +6,7 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 24 |
+| [RTL](rtl.md) | 25 |
 | [VHDL](vhdl.md) | 1 |
 | [HDL generator](hdl-generator.md) | 6 |
 | [Hardware compiler](hardware-compiler.md) | 1 |
@@ -28,8 +28,8 @@
 | [Parasitic extraction](extraction.md) | 1 |
 | [PDK](pdk.md) | 6 |
 | [Design data / formats](design-data.md) | 5 |
-| [Reference design](reference-design.md) | 9 |
-| [RISC-V](risc-v.md) | 6 |
+| [Reference design](reference-design.md) | 10 |
+| [RISC-V](risc-v.md) | 7 |
 | [Analog / RF](analog.md) | 13 |
 | [SPICE simulation](spice.md) | 3 |
 | [Schematic](schematic.md) | 2 |
